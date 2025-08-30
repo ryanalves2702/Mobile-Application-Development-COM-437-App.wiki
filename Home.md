@@ -5,6 +5,8 @@ COM-437
 
 Mobile Application Development
 
+Professor Worsley
+
 ### Welcome to the To-Do List Application Wiki!
 
 The application that I will be creating for the term is going to be a To-Do list app. I've gone ahead and decided to make this app this term because I've observed in my day-to-day life that I sometimes struggle to complete all of my tasks in a given day. Whether it's because I get busy or sidetracked, I've come to realize that making a To-Do list is a big help in making sure that I map out all my tasks for the day, and hit each one without forgetting about them. So I not only want to create this To-Do list app to help myself, but I'm also making it to help others who may have the same problem as I do. I feel like some people who work in businesses that have a lot of work to do can easily forget some of their tasks that they need to complete. My app will be able to help those people as well by helping them keep track of all their tasks that they need to complete in their workday.
