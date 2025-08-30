@@ -1,9 +1,7 @@
 # To-Do List Application
 ## Ryan Alves
-
-## COM-437
-
-## Mobile Application Development
+COM-437
+Mobile Application Development
 
 Welcome to the To-Do List Application Wiki!
 
