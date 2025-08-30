@@ -1,11 +1,11 @@
 # To-Do List Application
-## Ryan Alves
+**Ryan Alves**
 
-## COM-437
+**COM-437**
 
-## Mobile Application Development
+**Mobile Application Development**
 
-## Professor Worsley
+**Professor Worsley**
 
 ### Welcome to the To-Do List Application Wiki!
 
