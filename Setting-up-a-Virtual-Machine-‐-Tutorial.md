@@ -26,7 +26,7 @@ Download the Ubuntu operating system from the Ubuntu website using this link: ht
 - Choose how much RAM you'd like to use for your virtual machine. A good rule of thumb is to use at least 2 GB or 2048 MB for Ubuntu.
 - Hit "Create a virtual hard disk now".
 - Select "VDI", which stands for VirtualBox Disk Image.
-- Be sure to utilize "Dynamically allocated" storage.
+- Be sure to utilize "Dynamically Allocated" storage.
 - Choose your desired size for the virtual machine.
 
 ### Step 5: Integrate the ISO File
