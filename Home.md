@@ -1,11 +1,11 @@
 # To-Do List Application
-**Ryan Alves**
+Ryan Alves
 
-**COM-437**
+Professor Worsley
 
-**Mobile Application Development**
+COM-437: Mobile Application Development
 
-**Professor Worsley**
+Saint Leo University
 
 ### Welcome to the To-Do List Application Wiki!
 
