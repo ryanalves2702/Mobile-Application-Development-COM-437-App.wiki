@@ -7,7 +7,7 @@ COM 437: Mobile Application Development
 
 Saint Leo University
 
-## Welcome! This is going to be a step-by-step guide on how to install, create, and start using a Virtual Machine. For the sake of this tutorial, we will be using the VirtualBox software in conjunction with the Ubuntu operating system for the virtual machine.
+## Welcome! This is going to be a step-by-step guide on how to install, create, and start using a Virtual Machine. For the sake of this tutorial, we will be using the VirtualBox software as our Virtual Machine, in conjunction with the Ubuntu Operating System for the Virtual Machine.
 
 ### Step 1: Download VirtualBox
 - Download VirtualBox from the VirtualBox website using this link: https://www.virtualbox.org/.
