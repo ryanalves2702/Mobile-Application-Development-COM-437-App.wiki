@@ -3,7 +3,7 @@ Ryan Alves
 
 Professor Worsley
 
-COM-437: Mobile Application Development
+COM 437: Mobile Application Development
 
 Saint Leo University
 
