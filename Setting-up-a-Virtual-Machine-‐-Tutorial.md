@@ -43,4 +43,4 @@ Download the Ubuntu operating system from the Ubuntu website using this link: ht
 When Ubuntu is fully installed, restart the Virtual Machine. This is just simply routine, it ensures that the virtual machine is able to booted up properly.
 
 ### Step 8: Begin Working with the Virtual Machine
-Now you can begin using your Ubuntu virtual machine using VirtualBox.
+Now you can begin using your Ubuntu virtual machine using VirtualBox. Enjoy!
