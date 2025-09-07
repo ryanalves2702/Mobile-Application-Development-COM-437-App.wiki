@@ -35,8 +35,7 @@ Download the Ubuntu operating system from the Ubuntu website using this link: ht
 - Hit "Choose a disk file" and be sure to select your Ubuntu ISO that was downloaded before.
 
 ### Step 6: Start your Virtual Machine
-- Start your virtual machine
-- Next, you will be prompted to choose a language and keyboard layout.
+- You will be prompted to choose a language and keyboard layout.
 - Select "Install Ubuntu".
 - Let it build with the default settings.
 
