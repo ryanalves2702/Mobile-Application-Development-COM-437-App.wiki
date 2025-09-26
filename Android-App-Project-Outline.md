@@ -9,7 +9,7 @@ Saint Leo University
 
 ### Project Description
 
-The Android application that will be created is a to-do list app. This app will be a simple application that will be designed to help users to simply organize their daily tasks effectively on any given day. It will allow users to add, edit, and keep track of their tasks as their day goes on. The app will provide the user with a user-friendly user interface in order to avoid any confusion when using the app; after all, it is meant to be simple and easy to use. The goal of the to-do list app is to provide users with enhanced productivity and task management for all users, anywhere from personal use to college students needing to keep track of assignments, and especially to workers in businesses that need to keep track of a ton of tasks in their day.
+The Android application that will be created is a to-do list app. This app will be a simple application that will be designed to help users to simply organize their daily tasks effectively on any given day. It will allow users to add, edit, and keep track of their tasks as their day goes on. The app will also allow for users to select different priority levels for each of their tasks (Low, Medium, High). The app will provide the user with a user-friendly user interface in order to avoid any confusion when using the app; after all, it is meant to be simple and easy to use. The goal of the to-do list app is to provide users with enhanced productivity and task management for all users, anywhere from personal use to college students needing to keep track of assignments, and especially to workers in businesses that need to keep track of a ton of tasks in their day.
 
 ### Problem to be Addressed
 
