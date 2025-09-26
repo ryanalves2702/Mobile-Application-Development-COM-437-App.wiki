@@ -54,10 +54,6 @@ The designs and wireframes for the to-do list app are listed below:
 
 <img width="635" height="265" alt="Updated Wireframes M5" src="https://github.com/user-attachments/assets/3155c442-9f40-4440-8873-0fec3894ddaa" />
 
-**Wireframe Drawing:**
-
-![Drawn Wireframe](https://github.com/user-attachments/assets/8d519f78-bc83-4f9c-8502-cf93d96ee4d3)
-
 ### Word Outline:
 
 https://docs.google.com/document/d/180ZQOszE30sgE3mhKlgUuKMZ1hL5Bte1/edit?usp=sharing&ouid=111946477793718433431&rtpof=true&sd=true
